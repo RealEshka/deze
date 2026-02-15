@@ -1,0 +1,11 @@
+ff.py:
+-----
+imenyk = input("Введи іменик:")
+dieslovo= input("Введи дієслово:")
+prikmetnuk = input("Введи прикметник:")
+print("Одного разу",prikmetnuk,imenyk,"вирішив",dieslovo,"через паркан")
+
+ААА.py:
+------
+
+
